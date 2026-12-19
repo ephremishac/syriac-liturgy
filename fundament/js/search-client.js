@@ -15,7 +15,7 @@ const typesenseInstantsearchAdapter = new TypesenseInstantSearchAdapter({
     //  queryBy is required.
     //  filterBy is managed and overridden by InstantSearch.js. To set it, you want to use one of the filter widgets like refinementList or use the `configure` widget.
     additionalSearchParameters: {
-        'query_by': 'text_of_section'
+        'query_by': [ 'text_of_section','title_of_section' ]
     }
 });
 const searchClient = typesenseInstantsearchAdapter.searchClient;

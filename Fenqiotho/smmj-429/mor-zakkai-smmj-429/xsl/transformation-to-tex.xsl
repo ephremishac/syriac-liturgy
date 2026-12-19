@@ -19,7 +19,7 @@
         \let\myfont\normalfont
         \usepackage{fancyhdr}
         \pagestyle{fancy}
-        \chead{\myfont\textit{Commemoration of Mor Zakkai}}
+        \chead{\myfont\textit{Commemoration of Mor Zokhe (Saint Nicholas)}}
         \renewcommand\footrulewidth{0.4pt}
         %\fancyfoot[L]{\myfont\textsc{Ephrem Aboud Ishac}}
         \fancyfoot[C]{\myfont\thepage}
